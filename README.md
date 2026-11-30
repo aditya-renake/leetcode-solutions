@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [2491-smallest-even-multiple](https://github.com/aditya-renake/leetcode-solutions/tree/master/2491-smallest-even-multiple) |
 | [2556-convert-the-temperature](https://github.com/aditya-renake/leetcode-solutions/tree/master/2556-convert-the-temperature) |
 | [2752-sum-multiples](https://github.com/aditya-renake/leetcode-solutions/tree/master/2752-sum-multiples) |
 | [2812-find-the-maximum-achievable-number](https://github.com/aditya-renake/leetcode-solutions/tree/master/2812-find-the-maximum-achievable-number) |
@@ -62,4 +63,8 @@
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/aditya-renake/leetcode-solutions/tree/master/0682-baseball-game) |
+## Number Theory
+|  |
+| ------- |
+| [2491-smallest-even-multiple](https://github.com/aditya-renake/leetcode-solutions/tree/master/2491-smallest-even-multiple) |
 <!---LeetCode Topics End-->
