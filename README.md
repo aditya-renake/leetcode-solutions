@@ -26,6 +26,7 @@
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/aditya-renake/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
+| [0078-subsets](https://github.com/aditya-renake/leetcode-solutions/tree/master/0078-subsets) |
 | [0152-maximum-product-subarray](https://github.com/aditya-renake/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0643-maximum-average-subarray-i](https://github.com/aditya-renake/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/aditya-renake/leetcode-solutions/tree/master/0682-baseball-game) |
@@ -67,4 +68,12 @@
 |  |
 | ------- |
 | [2491-smallest-even-multiple](https://github.com/aditya-renake/leetcode-solutions/tree/master/2491-smallest-even-multiple) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/aditya-renake/leetcode-solutions/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/aditya-renake/leetcode-solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
